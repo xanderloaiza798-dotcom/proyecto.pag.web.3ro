@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recicla Fácil | Aprende y clasifica</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#inicio">♻ Recicla Fácil</a>
+    <nav>
+      <a href="#inicio">Inicio</a><a href="#aprende">Aprende</a><a href="#clasifica">Clasifica</a><a href="#consejos">Consejos</a>
+    </nav>
+  </header>
+
+  <!-- Sección 1: Inicio -->
+  <section id="inicio" class="portada">
+    <div class="ancho">
+      <div>
+        <p class="etiqueta">Educación ambiental</p>
+        <h1>Cuidemos el planeta,<br><em>un residuo a la vez</em></h1>
+        <p>Aprende qué es el reciclaje, identifica cada material y pon a prueba lo que sabes.</p>
+        <a class="boton claro" href="#clasifica">Empezar a jugar</a>
+        <a class="boton borde" href="#aprende">Quiero aprender</a>
+      </div>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" class="planeta" role="img" aria-label="Planeta Tierra girando"><style>.planeta .g{animation:girar-tierra 14s linear infinite}.planeta .o{animation:girar-orbita 30s linear infinite;transform-origin:150px 150px}@keyframes girar-tierra{to{transform:translateX(-200px)}}@keyframes girar-orbita{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.planeta .g,.planeta .o{animation:none}}</style>
+<defs><clipPath id="recorte-planeta"><circle cx="150" cy="150" r="100"/></clipPath><radialGradient id="sombra-planeta" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#002244" stop-opacity=".55"/></radialGradient></defs>
+<circle cx="150" cy="150" r="112" fill="#b3e5fc" opacity=".3"/><circle cx="150" cy="150" r="100" fill="#1e88e5"/>
+<g clip-path="url(#recorte-planeta)"><g class="g" fill="#66bb6a"><g transform="translate(50 50)"><path d="M20 70q20-30 55-22 14 12-6 22t-8 30q-20 8-22-10T20 70zM70 120q22-8 30 10t-10 40q-16 8-14-16t-6-34zM120 50q30-20 52 0t-8 26q-8 20-24 8t-20-34zM140 130q24-10 36 8t-18 18q-24-2-18-26z"/></g><g transform="translate(250 50)"><path d="M20 70q20-30 55-22 14 12-6 22t-8 30q-20 8-22-10T20 70zM70 120q22-8 30 10t-10 40q-16 8-14-16t-6-34zM120 50q30-20 52 0t-8 26q-8 20-24 8t-20-34zM140 130q24-10 36 8t-18 18q-24-2-18-26z"/></g><g transform="translate(450 50)"><path d="M20 70q20-30 55-22 14 12-6 22t-8 30q-20 8-22-10T20 70zM70 120q22-8 30 10t-10 40q-16 8-14-16t-6-34zM120 50q30-20 52 0t-8 26q-8 20-24 8t-20-34zM140 130q24-10 36 8t-18 18q-24-2-18-26z"/></g></g></g>
+<circle cx="150" cy="150" r="100" fill="url(#sombra-planeta)"/>
+<g class="o"><circle cx="150" cy="150" r="132" fill="none" stroke="#a5d6a7" stroke-width="4" stroke-dasharray="110 28" stroke-linecap="round"/><circle cx="282" cy="150" r="10" fill="#ffca28"/></g></svg>
+    </div>
+  </section>
+
+  <main class="ancho">
+    <!-- Sección 2: Aprende -->
+    <section id="aprende">
+      <h2>Aprende</h2>
+      <div class="dos">
+        <article class="caja aparece"><h3>¿Qué es el reciclaje?</h3><p>Es el proceso de aprovechar materiales desechados para convertirlos en nuevos productos.</p></article>
+        <article class="caja aparece"><h3>¿Por qué es importante?</h3><p>Ayuda a cuidar el medio ambiente, ahorra materias primas y reduce la basura que termina en los botaderos.</p></article>
+      </div>
+      <div class="rejilla">
+        <article class="tipo aparece" style="--c:#1976d2">
+          <span class="icono img-botella" role="img" aria-label="Botella plástica"></span>
+          <h3>Plástico</h3><p>Botellas y algunos recipientes.</p>
+          <p class="si"><b>Sí:</b> botellas de agua y envases limpios.</p><p class="no"><b>Ojo:</b> vacíalos y enjuágalos antes.</p>
+        </article>
+        <article class="tipo aparece" style="--c:#757575">
+          <span class="icono img-caja" role="img" aria-label="Caja de cartón"></span>
+          <h3>Papel y cartón</h3><p>Hojas, periódicos y cajas.</p>
+          <p class="si"><b>Sí:</b> cuadernos usados, cajas y revistas.</p><p class="no"><b>Ojo:</b> el papel con grasa o mojado no sirve.</p>
+        </article>
+        <article class="tipo aparece" style="--c:#00838f">
+          <span class="icono img-frasco" role="img" aria-label="Frasco de vidrio"></span>
+          <h3>Vidrio</h3><p>Botellas y frascos.</p>
+          <p class="si"><b>Sí:</b> frascos de conserva y botellas.</p><p class="no"><b>Ojo:</b> envuelve el vidrio roto para evitar cortes.</p>
+        </article>
+        <article class="tipo aparece" style="--c:#e53935">
+          <span class="icono img-lata" role="img" aria-label="Lata"></span>
+          <h3>Metal</h3><p>Latas y algunos envases.</p>
+          <p class="si"><b>Sí:</b> latas de atún y de bebidas.</p><p class="no"><b>Ojo:</b> quita los restos de comida.</p>
+        </article>
+        <article class="tipo aparece" style="--c:#43a047">
+          <span class="icono img-banano" role="img" aria-label="Cáscara de banano"></span>
+          <h3>Orgánico</h3><p>Restos de comida y plantas.</p>
+          <p class="si"><b>Sí:</b> cáscaras, hojas y verduras.</p><p class="no"><b>Ojo:</b> no lo mezcles con los reciclables.</p>
+        </article>
+      </div>
+      <p class="nota">Las pilas, medicamentos y aparatos electrónicos necesitan una forma diferente de eliminación.</p>
+      <div class="tres">
+        <article class="aparece"><b>Reduce</b><p>Compra solo lo necesario.</p></article>
+        <article class="aparece"><b>Reutiliza</b><p>Dale otra vida a tus objetos.</p></article>
+        <article class="aparece"><b>Recicla</b><p>Separa según el material.</p></article>
+      </div>
+    </section>
+
+    <!-- Sección 3: Clasifica -->
+    <section id="clasifica">
+      <h2>Clasifica el residuo</h2>
+      <p class="guia">Toca el tacho correcto o arrastra el residuo hasta él.</p>
+      <div class="juego">
+        <div class="marcador"><span id="contador"></span><span id="puntos"></span></div>
+        <div class="barra"><div id="progreso"></div></div>
+        <div id="residuo" draggable="true">
+          <span id="imagen" class="icono img-botella" role="img" aria-label=""></span>
+          <strong id="nombre"></strong>
+        </div>
+        <p id="mensaje" aria-live="polite"></p>
+        <div class="tachos">
+        <button class="tacho" data-tipo="plastico" aria-label="Tacho azul: Plástico">
+          <svg viewBox="0 0 120 160" aria-hidden="true">
+            <ellipse cx="60" cy="154" rx="46" ry="5" fill="#000" opacity=".12"/>
+            <path d="M18 42h84l-9 104q-1 8-9 8H36q-8 0-9-8z" fill="#1976d2" stroke="#0d47a1" stroke-width="3"/>
+            <path d="M31 56l5 84M89 56l-5 84" stroke="#0d47a1" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+            <circle cx="60" cy="104" r="28" fill="#fff"/><g fill="#0d47a1"><path d="M54 82h12v8l6 9v25q0 4-4 4H52q-4 0-4-4V99l6-9z"/></g>
+            <g class="tapa"><rect x="46" y="18" width="28" height="12" rx="5" fill="#0d47a1"/><rect x="10" y="27" width="100" height="16" rx="8" fill="#1976d2" stroke="#0d47a1" stroke-width="3"/></g>
+          </svg>
+          <b>Plástico</b><small>Tacho azul</small>
+        </button>
+        <button class="tacho" data-tipo="papel" aria-label="Tacho gris: Papel y cartón">
+          <svg viewBox="0 0 120 160" aria-hidden="true">
+            <ellipse cx="60" cy="154" rx="46" ry="5" fill="#000" opacity=".12"/>
+            <path d="M18 42h84l-9 104q-1 8-9 8H36q-8 0-9-8z" fill="#757575" stroke="#424242" stroke-width="3"/>
+            <path d="M31 56l5 84M89 56l-5 84" stroke="#424242" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+            <circle cx="60" cy="104" r="28" fill="#fff"/><g fill="#424242"><path d="M47 82h18l9 9v37H47z"/></g>
+            <g class="tapa"><rect x="46" y="18" width="28" height="12" rx="5" fill="#424242"/><rect x="10" y="27" width="100" height="16" rx="8" fill="#757575" stroke="#424242" stroke-width="3"/></g>
+          </svg>
+          <b>Papel y cartón</b><small>Tacho gris</small>
+        </button>
+        <button class="tacho" data-tipo="vidrio-metal" aria-label="Tacho blanco: Vidrio y metal">
+          <svg viewBox="0 0 120 160" aria-hidden="true">
+            <ellipse cx="60" cy="154" rx="46" ry="5" fill="#000" opacity=".12"/>
+            <path d="M18 42h84l-9 104q-1 8-9 8H36q-8 0-9-8z" fill="#fafafa" stroke="#90a4ae" stroke-width="3"/>
+            <path d="M31 56l5 84M89 56l-5 84" stroke="#90a4ae" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+            <circle cx="60" cy="104" r="28" fill="#eceff1"/><g fill="#546e7a"><path d="M55 80h10v12l7 9v27H48v-27l7-9z"/></g>
+            <g class="tapa"><rect x="46" y="18" width="28" height="12" rx="5" fill="#90a4ae"/><rect x="10" y="27" width="100" height="16" rx="8" fill="#cfd8dc" stroke="#90a4ae" stroke-width="3"/></g>
+          </svg>
+          <b>Vidrio y metal</b><small>Tacho blanco</small>
+        </button>
+        <button class="tacho" data-tipo="organico" aria-label="Tacho verde: Orgánico">
+          <svg viewBox="0 0 120 160" aria-hidden="true">
+            <ellipse cx="60" cy="154" rx="46" ry="5" fill="#000" opacity=".12"/>
+            <path d="M18 42h84l-9 104q-1 8-9 8H36q-8 0-9-8z" fill="#43a047" stroke="#1b5e20" stroke-width="3"/>
+            <path d="M31 56l5 84M89 56l-5 84" stroke="#1b5e20" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+            <circle cx="60" cy="104" r="28" fill="#fff"/><g fill="#1b5e20"><path d="M46 124q-4-38 32-40 2 38-32 40z"/></g>
+            <g class="tapa"><rect x="46" y="18" width="28" height="12" rx="5" fill="#1b5e20"/><rect x="10" y="27" width="100" height="16" rx="8" fill="#43a047" stroke="#1b5e20" stroke-width="3"/></g>
+          </svg>
+          <b>Orgánico</b><small>Tacho verde</small>
+        </button>
+        </div>
+        <button id="reiniciar" class="boton" hidden>Jugar otra vez</button>
+      </div>
+      <p class="nota">Colores según la norma ecuatoriana NTE INEN 2841. Revisa también las indicaciones de tu localidad.</p>
+    </section>
+
+    <!-- Sección 4: Consejos -->
+    <section id="consejos">
+      <h2>Consejos</h2>
+      <p class="guia">Pequeñas acciones que puedes empezar hoy.</p>
+      <div class="rejilla">
+        <article class="consejo aparece"><span aria-hidden="true">🏠</span><h3>En casa</h3><ul><li>Separa los residuos con un recipiente para cada tipo.</li><li>Vacía, enjuaga y seca los envases.</li><li>Aplasta botellas y cajas para ahorrar espacio.</li></ul></article>
+        <article class="consejo aparece"><span aria-hidden="true">🏫</span><h3>En el colegio</h3><ul><li>Usa las dos caras de cada hoja: no desperdicies papel.</li><li>Arroja cada residuo en su tacho.</li><li>Explica a un compañero cómo separar.</li></ul></article>
+        <article class="consejo aparece"><span aria-hidden="true">🛒</span><h3>Al comprar</h3><ul><li>Lleva tu propia bolsa.</li><li>Elige productos con menos empaque.</li><li>Evita los desechables innecesarios.</li></ul></article>
+        <article class="consejo aparece"><span aria-hidden="true">♻️</span><h3>Antes de botar</h3><ul><li>Reutiliza frascos como organizadores.</li><li>Dona lo que todavía sirve.</li><li>Entrega pilas y aparatos en puntos de recolección especial.</li></ul></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <b>Unidad Educativa Fiscal Dolores Sucre</b>
+    <p>Proyecto de grado · 3ro Técnico Informática "A" · 2026 - 2027</p>
+    <p>Christhian Javier Cedeño Chiquito · Anthony Ariel Baque Sánchez · Joel Alexander Loaiza Bravo</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
